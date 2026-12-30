@@ -3,14 +3,14 @@
   "noticeTitle": "LONGMA 1-0 정식 오픈",
   "changelog": [
     "LONGMA PC 런처 첫 배포 (1-0)",
-    "1맵 도랑 타기 & 2맵 이로하자카 점프 수록"
+    "Windows 및 macOS 빌드 동시 지원"
   ],
   "windows": {
-    "url": "https://github.com/1995suwoncampeon-eng/LONGMA/releases/download/window/1-0.zip",
+    "url": "https://github.com/1995suwoncampeon-eng/LONGMA/releases/download/win%26mac/1-0win.zip",
     "exe": "projectD.exe"
   },
   "macos": {
-    "url": "https://github.com/1995suwoncampeon-eng/LONGMA/releases/download/mac/1-0.zip",
+    "url": "https://github.com/1995suwoncampeon-eng/LONGMA/releases/download/win%26mac/1-0mac.zip",
     "app": "projectD.app"
   }
 }
